@@ -1,0 +1,22 @@
+{
+  "name": "day-aggregator",
+  "version": "1.0.0",
+  "description": "Aggregates date-based values by day of the week with interpolation",
+  "main": "solution.js",
+  "scripts": {
+    "test": "node test.js",
+    "start": "node solution.js"
+  },
+  "keywords": [
+    "date",
+    "aggregation",
+    "day-of-week",
+    "interpolation",
+    "javascript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=12.0.0"
+  }
+}
